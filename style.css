@@ -1,0 +1,180 @@
+:root{
+  --main:#005823;       /* verde Eucatur */
+  --accent:#E31C23;     /* vermelho logo */
+  --bg:#f4f7f9;
+  --card:#ffffff;
+  --shadow:0 10px 25px rgba(0,0,0,.08);
+  --text:#1f2933;
+  --soft:#6b7280;
+}
+
+*{
+  box-sizing:border-box;
+  font-family:Segoe UI, Inter, Arial, sans-serif;
+}
+
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+}
+
+/* HEADER FIXA */
+
+.top{
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  background:white;
+  z-index:1000;
+  box-shadow:0 6px 20px rgba(0,0,0,.08);
+}
+
+.header-content{
+  max-width:1200px;
+  margin:auto;
+  padding:18px 30px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:20px;
+  flex-wrap:wrap;
+}
+
+.header-content h1{
+  color:var(--main);
+  font-size:24px;
+  margin:0;
+  font-weight:700;
+}
+
+/* BUSCA */
+
+.search-box{
+  background:#eef2f4;
+  border-radius:14px;
+  padding:10px 16px;
+  display:flex;
+  align-items:center;
+  gap:8px;
+  min-width:260px;
+  border:1px solid #dde3e8;
+}
+
+.search-box span{
+  color:var(--soft);
+}
+
+.search-box input{
+  border:none;
+  background:transparent;
+  outline:none;
+  font-size:15px;
+  width:220px;
+}
+
+/* GRID */
+
+.grid{
+  margin-top:85px;
+  padding:35px;
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(260px,1fr));
+  gap:25px;
+}
+
+/* CARDS */
+
+.card{
+  background:var(--card);
+  border-radius:16px;
+  box-shadow:var(--shadow);
+  padding:22px;
+  cursor:pointer;
+  transition:.25s ease;
+  position:relative;
+  border:2px solid transparent;
+}
+
+.card:hover{
+  transform:translateY(-6px);
+  border-color:var(--main);
+}
+
+.card img{
+  width:60px;
+  height:60px;
+  object-fit:contain;
+  margin-bottom:12px;
+}
+
+.card h3{
+  font-size:16px;
+  margin:0;
+  font-weight:600;
+}
+
+/* ÍCONE CREDENCIAL */
+
+.lock{
+  position:absolute;
+  top:14px;
+  right:14px;
+  font-size:18px;
+  color:var(--accent);
+  cursor:pointer;
+}
+
+/* MODAL */
+
+.modal{
+  display:none;
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,.55);
+  justify-content:center;
+  align-items:center;
+  z-index:2000;
+}
+
+.modal-box{
+  background:white;
+  padding:28px;
+  border-radius:18px;
+  width:320px;
+  text-align:center;
+  animation:pop .25s ease;
+  position:relative;
+}
+
+.modal-box h2{
+  color:var(--main);
+  margin-top:0;
+}
+
+.modal-box p{
+  margin:10px 0;
+}
+
+@keyframes pop{
+  from{transform:scale(.75);opacity:0}
+  to{transform:scale(1);opacity:1}
+}
+
+/* BOTÃO FECHAR */
+
+.modal-close{
+  position:absolute;
+  top:14px;
+  right:18px;
+  font-size:22px;
+  cursor:pointer;
+  color:#888;
+  transition:.2s;
+}
+
+.modal-close:hover{
+  color:var(--accent);
+  transform:scale(1.15);
+}

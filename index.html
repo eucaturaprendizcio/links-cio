@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Links de Acesso</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="header-content">
+    <h1>LINKS DE ACESSO</h1>
+
+    <div class="search-box">
+      <span class="icon">🔍</span>
+      <input id="search" placeholder="Buscar sistema ou planilha...">
+    </div>
+  </div>
+</header>
+
+<section id="cards" class="grid"></section>
+
+<!-- MODAL -->
+<div id="modal" class="modal">
+  <div class="modal-box">
+    <span class="modal-close" onclick="fecharModal()">✕</span>
+    <h2>Credenciais</h2>
+    <p>Usuário: <strong id="user"></strong></p>
+    <p>Senha: <strong id="pass"></strong></p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
